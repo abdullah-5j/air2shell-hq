@@ -1,0 +1,8 @@
+# Keep simulation files and local exports private.
+*.[pP][kK][tT]
+*.[pP][kK][aA]
+*.[pP][kK][zZ]
+*.zip
+*.bak
+Thumbs.db
+.DS_Store
