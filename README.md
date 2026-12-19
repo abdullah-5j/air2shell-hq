@@ -1,4 +1,4 @@
-# ![Air2Shell HQ](assets/air2shell-hq.svg)
+# ![Air2Shell HQ](assets/hq-switch.webp)
 
 **Network design and security in Cisco Packet Tracer** · Muhammad Abdullah
 
