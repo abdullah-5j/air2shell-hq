@@ -179,11 +179,3 @@ For a real deployment, I would move that notice to the staff portal and include 
 
 **The DHCP failure taught me where to start.** Several clients had `169.254.x.x` addresses. The clue was that the infrastructure server could not reach its own gateway. Its switch port was in VLAN 1, and only VLAN 1 was active on the trunk. After restoring VLAN 50 and correcting the staff port assignments, I waited until the required VLANs appeared in the forwarding list. PC16 then received `10.42.30.10`.
 
-For the next network, I would start with four questions.
-
-1. Which devices can share a local network, and which need a routed boundary?
-2. For each service, which client should succeed and which should be denied?
-3. Where does the reply go after routing and any address translation?
-4. What can a visitor actually read on the public page?
-
-This simulation uses plain HTTP and a single core. My first upgrades would be HTTPS, individual portal accounts and a second path for internal traffic if the core fails.
