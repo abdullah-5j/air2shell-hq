@@ -1,4 +1,4 @@
-# ![Air2Shell HQ](assets/hq-switch.webp)
+<h1 align="center"><img src="assets/skull.svg" width="26" height="26" alt=""> Air2Shell HQ</h1>
 
 **Network design and security in Cisco Packet Tracer** · Muhammad Abdullah
 
