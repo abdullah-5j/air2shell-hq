@@ -1,6 +1,6 @@
 <h1 align="center"><img src="assets/skull.svg" width="26" height="26" alt=""> Air2Shell HQ</h1>
 
-**Network design and security in Cisco Packet Tracer** · Muhammad Abdullah
+**Network design and security in Cisco Packet Tracer** 
 
 Air2Shell (A2S) is a cybersecurity startup I imagined with four founders, ten employees and an academy for twenty interns. I built its office network around a question I could test at two desks. **Could an analyst read the shift handover on a company PC while the same page stayed private on their personal laptop?**
 
