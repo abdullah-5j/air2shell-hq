@@ -1,8 +1,4 @@
-<p align="center">
-  <img src="assets/a2s.png" width="96" alt="Air2Shell">
-</p>
-
-# Air2Shell HQ
+# ![Air2Shell HQ](assets/air2shell-hq.svg)
 
 **Network design and security in Cisco Packet Tracer** · Muhammad Abdullah
 
